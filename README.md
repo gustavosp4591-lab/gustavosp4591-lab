@@ -74,21 +74,19 @@ Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com H
 </p>
 
 <br>
+<!-- == 03 ====== -->
 
-<!-- ============ 03 ============ -->
 <a name="projetos"></a>
 <p><img src="assets/tags/03-projetos-em-destaque.svg" width="880" alt="03 Projetos em destaque"></p>
-
 <table width="100%">
   <tr><th align="left" width="30%">Projeto</th><th align="left">O que você vai encontrar</th></tr>
+  <tr><td><a href="https://github.com/gustavosp4591-lab/avero-sales-database"><b>AveroDB</b></a></td><td>Banco de dados SQL Server de uma loja fictícia de eletrônicos: clientes, produtos, pedidos e itens, com 11 análises comerciais em SQL, diagrama ER e regras de negócio.</td></tr>
   <tr><td><a href="https://gustavosp4591-lab.github.io/portfolio/"><b>Meu portfólio</b></a></td><td>Meu site pessoal, com apresentação profissional, projetos e identidade visual própria.</td></tr>
 </table>
-
 <sub>Em desenvolvimento: novos projetos de Dados e Front-end, adicionados aqui assim que forem concluídos.</sub>
-
 <br>
-
 <!-- ============ 04 ============ -->
+
 <a name="formas"></a>
 <p><img src="assets/tags/04-trilha-das-formas.svg" width="880" alt="04 Trilha das formas"></p>
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-label="01 Sobre mim">
+<title>01 Sobre mim</title>
+<rect x="0.5" y="0.5" width="879" height="53" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="18" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.91"/>
+<rect x="18" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.30"/>
+<rect x="18" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.43"/>
+<rect x="31" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.29"/>
+<rect x="31" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.67"/>
+<rect x="31" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.33"/>
+<rect x="44" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.90"/>
+<rect x="44" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.51"/>
+<rect x="44" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.84"/>
+<text x="70" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">01</text>
+<text x="118" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e6edf3">Sobre mim</text>
+<line x1="0" y1="53" x2="880" y2="53" stroke="#ff5b3b" stroke-width="2" opacity="0.55"/>
+</svg>

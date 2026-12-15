@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" role="img" aria-label="AveroDB: R$ 82.430,00 de faturamento, 17 pedidos, ticket médio R$ 4.848,82, categoria campeã Câmera">
+<title>AveroDB em números</title>
+<rect x="0.5" y="0.5" width="879" height="121" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g>
+<animate attributeName="opacity" dur="2s" fill="freeze" values="0;0;1;1" keyTimes="0;0.000;0.300;1"/>
+<animateTransform attributeName="transform" type="translate" dur="2s" fill="freeze" values="0 10;0 10;0 0;0 0" keyTimes="0;0.000;0.300;1"/>
+<rect x="16" y="18" width="203" height="86" rx="10" fill="#161b22" stroke="#ff5b3b" stroke-opacity="0.5"/>
+<text x="118" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">R$ 82.430,00</text>
+<text x="118" y="86" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">faturamento analisado</text>
+</g>
+<g>
+<animate attributeName="opacity" dur="2s" fill="freeze" values="0;0;1;1" keyTimes="0;0.090;0.390;1"/>
+<animateTransform attributeName="transform" type="translate" dur="2s" fill="freeze" values="0 10;0 10;0 0;0 0" keyTimes="0;0.090;0.390;1"/>
+<rect x="231" y="18" width="203" height="86" rx="10" fill="#161b22" stroke="#ff5b3b" stroke-opacity="0.5"/>
+<text x="332" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">17</text>
+<text x="332" y="86" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">pedidos concluídos</text>
+</g>
+<g>
+<animate attributeName="opacity" dur="2s" fill="freeze" values="0;0;1;1" keyTimes="0;0.180;0.480;1"/>
+<animateTransform attributeName="transform" type="translate" dur="2s" fill="freeze" values="0 10;0 10;0 0;0 0" keyTimes="0;0.180;0.480;1"/>
+<rect x="446" y="18" width="203" height="86" rx="10" fill="#161b22" stroke="#ff5b3b" stroke-opacity="0.5"/>
+<text x="548" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">R$ 4.848,82</text>
+<text x="548" y="86" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">ticket médio</text>
+</g>
+<g>
+<animate attributeName="opacity" dur="2s" fill="freeze" values="0;0;1;1" keyTimes="0;0.270;0.570;1"/>
+<animateTransform attributeName="transform" type="translate" dur="2s" fill="freeze" values="0 10;0 10;0 0;0 0" keyTimes="0;0.270;0.570;1"/>
+<rect x="661" y="18" width="203" height="86" rx="10" fill="#161b22" stroke="#ff5b3b" stroke-opacity="0.5"/>
+<text x="762" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">Câmera</text>
+<text x="762" y="86" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">categoria campeã</text>
+</g>
+</svg>

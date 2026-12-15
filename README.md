@@ -27,17 +27,11 @@
 <a name="sobre-mim"></a>
 <p><img src="assets/novo-tag-01.svg" width="880" alt="01 Sobre mim"></p>
 
-Olá! Sou o Gustavo.
+<p align="center">
+  <img src="assets/novo-about.svg" width="880" alt="about: git log --graph — buscando o primeiro estágio em Dados; portfólio cyberpunk no ar; AveroDB publicado; Orbital Bank em andamento; ADS na FIAP desde ago 2025">
+</p>
 
-▸ Estudante de **Análise e Desenvolvimento de Sistemas** na FIAP (EAD), com formatura em agosto de 2027.
-
-▸ Estou desenvolvendo minhas habilidades em SQL, Python e bancos de dados relacionais, com foco em consultas, análise e organização de dados.
-
-▸ Atualmente, estudo modelagem de dados, consultas SQL e programação com Python por meio de exercícios e projetos práticos.
-
-▸ Meu objetivo é conquistar uma oportunidade de estágio em Dados ou Banco de Dados, contribuir com uma equipe e continuar evoluindo como desenvolvedor.
-
-Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com HTML, CSS e construção de interfaces.
+Olá! Sou o Gustavo, estudante de **Análise e Desenvolvimento de Sistemas** na FIAP (EAD), com formatura em agosto de 2027. Desenvolvo minhas habilidades em SQL, Python e bancos de dados relacionais por meio de exercícios e projetos práticos, com o objetivo de conquistar uma oportunidade de estágio em Dados ou Banco de Dados.
 
 <table width="100%">
   <tr><th align="left" width="30%">Procuro</th><td>Estágio em <b>Dados</b> (SQL e Python) ou em <b>Front-end</b> (HTML e CSS)</td></tr>
@@ -53,16 +47,8 @@ Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com H
 <p><img src="assets/novo-tag-02.svg" width="880" alt="02 Principais tecnologias"></p>
 
 <p align="center">
-  <img src="assets/novo-stack.svg" width="880" alt="SQL Server, Python, HTML5, CSS3, Git e GitHub">
+  <img src="assets/novo-stack.svg" width="880" alt="stack: SQL Server, Python, HTML5, CSS3, Git e GitHub">
 </p>
-
-▸ **SQL Server** — consultas, JOINs, agregações e CTEs para analisar dados.
-
-▸ **Python** — base sólida da linguagem, avançando para análise de dados com Pandas.
-
-▸ **HTML5 e CSS3** — construção de interfaces, como o meu portfólio.
-
-▸ **Git e GitHub** — versionamento e publicação dos meus projetos.
 
 <br>
 
@@ -70,17 +56,15 @@ Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com H
 <a name="projetos"></a>
 <p><img src="assets/novo-tag-03.svg" width="880" alt="03 Projetos em destaque"></p>
 
-<table width="100%">
-  <tr><th align="left" width="30%">Projeto</th><th align="left">O que você vai encontrar</th></tr>
-  <tr><td><a href="https://github.com/gustavosp4591-lab/avero-sales-database"><b>AveroDB</b></a></td><td>Banco de dados SQL Server de uma loja fictícia de eletrônicos: clientes, produtos, pedidos e itens, com 11 análises comerciais em SQL, diagrama ER e regras de negócio.</td></tr>
-  <tr><td><a href="https://gustavosp4591-lab.github.io/portfolio/"><b>Meu portfólio</b></a></td><td>Meu site pessoal, com apresentação profissional, projetos e identidade visual própria.</td></tr>
-</table>
+<p align="center">
+  <img src="assets/novo-projects.svg" width="880" alt="projects: avero-sales-database, portfolio, Orbital Bank e gustavosp4591-lab">
+</p>
 
 <p align="center">
   <img src="assets/novo-averodb.svg" width="880" alt="AveroDB em números: R$ 82.430,00 de faturamento, 17 pedidos concluídos, ticket médio R$ 4.848,82, categoria campeã Câmera">
 </p>
 
-<sub>Em desenvolvimento: novos projetos de Dados e Front-end, adicionados aqui assim que forem concluídos.</sub>
+<sub>Repositórios: <a href="https://github.com/gustavosp4591-lab/avero-sales-database">avero-sales-database</a> · <a href="https://github.com/gustavosp4591-lab/portfolio">portfolio</a> · <a href="https://gustavosp4591-lab.github.io/portfolio/">portfólio no ar</a></sub>
 
 <br>
 
@@ -99,14 +83,24 @@ Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com H
 <p><img src="assets/novo-tag-05.svg" width="880" alt="05 Estatísticas"></p>
 
 <p align="center">
-  <img src="assets/novo-stats.svg" width="880" alt="Linguagens mais usadas e constância">
+  <img src="assets/novo-stats.svg" width="880" alt="stats: 139 commits, 6 repositórios, 2 stars; linguagens HTML, CSS, SQL, JavaScript e Python">
 </p>
 
 <br>
 
 <!-- ============ 06 ============ -->
+<a name="constancia"></a>
+<p><img src="assets/novo-tag-06.svg" width="880" alt="06 Constância"></p>
+
+<p align="center">
+  <img src="assets/novo-streak.svg" width="880" alt="streak: 138 commits nos últimos 12 meses, streak atual de 1 dia, recorde de 4 dias, 34 dias ativos">
+</p>
+
+<br>
+
+<!-- ============ 07 ============ -->
 <a name="agora"></a>
-<p><img src="assets/novo-tag-06.svg" width="880" alt="06 Agora"></p>
+<p><img src="assets/novo-tag-07.svg" width="880" alt="07 Agora"></p>
 
 ▸ **Orbital Bank** — projeto SQL Server em andamento: banco de um banco fictício, com consultas avançadas, views e documentação em construção.
 
@@ -116,13 +110,15 @@ Tecnologias em estudo: SQL e Python. Também tenho experiência acadêmica com H
 
 <br>
 
-<!-- ============ 07 ============ -->
+<!-- ============ 08 ============ -->
 <a name="contato"></a>
-<p><img src="assets/novo-tag-07.svg" width="880" alt="07 Contato"></p>
+<p><img src="assets/novo-tag-08.svg" width="880" alt="08 Contato"></p>
+
+<p align="center">
+  <img src="assets/novo-footer.svg" width="880" alt="git push origin main — GitHub, LinkedIn, Instagram e e-mail">
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gustavo-dacruz-92279437b"><img src="https://img.shields.io/badge/LINKEDIN-FF5B3B?style=for-the-badge" alt="LinkedIn"></a>
   <a href="https://gustavosp4591-lab.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-FF5B3B?style=for-the-badge" alt="Portfólio"></a>
 </p>
-
-<p align="center"><sub>Calma na postura. Força nos estudos. Constância pra próxima missão.</sub></p>

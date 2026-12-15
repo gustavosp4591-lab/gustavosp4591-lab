@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-label="06 Agora">
-<title>06 Agora</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-label="06 Constância">
+<title>06 Constância</title>
 <rect x="0.5" y="0.5" width="879" height="53" rx="12" fill="#0d1117" stroke="#30363d"/>
-<rect x="18" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.83"/>
-<rect x="18" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.46"/>
-<rect x="18" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.70"/>
-<rect x="31" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.69"/>
-<rect x="31" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.60"/>
-<rect x="31" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.43"/>
-<rect x="44" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.36"/>
-<rect x="44" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.28"/>
-<rect x="44" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.61"/>
+<rect x="18" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.85"/>
+<rect x="18" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.39"/>
+<rect x="18" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.88"/>
+<rect x="31" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.32"/>
+<rect x="31" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.29"/>
+<rect x="31" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.85"/>
+<rect x="44" y="10" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.61"/>
+<rect x="44" y="23" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.90"/>
+<rect x="44" y="36" width="10" height="10" rx="2" fill="#ff5b3b" opacity="0.80"/>
 <text x="70" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" font-weight="bold" fill="#ff5b3b">06</text>
-<text x="118" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e6edf3">Agora</text>
+<text x="118" y="36" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#e6edf3">Constância</text>
 <line x1="0" y1="53" x2="880" y2="53" stroke="#ff5b3b" stroke-width="2" opacity="0.55"/>
 </svg>
